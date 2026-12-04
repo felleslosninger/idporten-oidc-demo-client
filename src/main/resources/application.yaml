@@ -6,6 +6,9 @@ server:
     session:
       tracking-modes:
         - cookie  # to block session via url
+  tomcat:
+    # Tomcat default is 10; browsers with long language lists send more in Accept-Language
+    max-locale-count: 50
 
 info:
   version: '@project.version@'
